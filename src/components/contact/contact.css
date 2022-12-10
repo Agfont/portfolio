@@ -1,0 +1,142 @@
+.c {
+    display: flex;
+    height: 100vh;
+    position: relative;
+}
+
+.c-bg {
+    width: 20px;
+    height: 100%;
+    background-color: #59b256;
+    position: absolute; /* don't distract other divs*/
+}
+
+.c-wrapper {
+    display: flex; /* left and right side */
+    padding: 50px;
+    position: absolute; /* c-wrapper fill all space */
+    top: 0; right: 0; bottom: 0; left: 0; /* c-wrapper fill all space */
+    gap: 10px; /* space between child divs */
+    justify-content: flex-start;
+}
+
+.c-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.c-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 150px;
+}
+
+.c-title {
+    font-size: 48px;
+    margin-bottom: 30px;
+    width: 90%;
+}
+
+.c-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.c-info-item {
+    display: flex;
+    align-items: center;
+    font-weight: 300;
+    width: 90%;
+}
+
+.c-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+.c-desc {
+    font-weight: 200;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+}
+
+input {
+    width: 60%;
+    height: 50px;
+    border: none;
+    border-bottom: 1px solid black;
+    margin: 10px 0px;
+    font-size: 14px;
+    padding-left: 10px; /* for placeholder */
+}
+
+textarea {
+    width: 100%;
+    margin: 10px 0px;
+    padding-left: 10px;
+    padding-top: 5px;
+    font-size: 14px;
+    resize: none; /* disable resize */
+}
+
+button {
+    border: none;
+    padding: 15px;
+    background-color: #59b256;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Responsive design */
+@media screen and (max-width: 480px) {
+    .c-bg {width: 15px;}
+    .c-wrapper {
+        flex-direction: column;
+        padding: 0px 30px;
+    }
+
+    .c-title {
+        margin-top: 10px;
+        font-size: 26px;
+        width: 100%;
+    }
+
+    .c-info-item {
+        font-size: 14px;
+    }
+    .c-desc { display: none; }
+
+    form {
+        margin-top: 0px;
+        display: flex;
+        flex-direction: row;
+        flex: 1;
+        flex-wrap: wrap;
+    }
+
+    input {
+        width: 35%;
+        height: 40px;
+        margin: 10px;
+        margin-left: 0px;
+    }
+
+    textarea {
+        padding-top: 0px;
+    }
+
+    button {
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+}

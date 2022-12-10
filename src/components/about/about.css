@@ -1,0 +1,84 @@
+.a {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.a-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    position: relative;
+}
+
+.a-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.a-card.bg {
+    position: relative;
+    top: -4vw;
+    left: -4vw;
+    background-color:lightblue;
+}
+
+.a-card {
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    border-radius: 30px;
+    z-index: 2;
+    overflow: hidden; /* show curved border */
+}
+
+.a-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.a-title {
+    font-weight: 400;
+}
+
+.a-sub {
+    margin: 20px 0px;
+}
+
+.a-desc {
+    font-weight: 300;
+}
+
+/* Responsive design */
+@media screen and (max-width: 480px) {
+    .a {
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .a-left {
+        width: 100%;
+    }
+
+    .a-card {
+        position: static; /* prevent image overflow text */
+        height: 35vh;
+    }
+
+    .a-card.bg {
+        display: none;
+    }
+
+    .a-right {
+        padding: 20px;
+    }
+    .a-sub {
+        margin: 10px 0px;
+    }
+}

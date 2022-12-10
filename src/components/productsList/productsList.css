@@ -1,0 +1,46 @@
+.pl {
+    padding: 30px 10px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+}
+
+.pl-texts {
+    width: 65%;
+    margin-bottom: 10px;
+}
+
+.pl-title {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.pl-desc {
+    margin: 20px 0px; /* Y X */
+}
+
+.pl-list {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap; /* wrap if don't fit*/
+    justify-content: center;
+    gap: 30px 25px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 480px) {
+    .pl { 
+        padding: 20px 0px;
+        padding-top: 0px;
+        height: auto;
+    }
+
+    .pl-desc { display: none; }
+
+    .pl-list { gap: 20px 15px; }
+
+}
