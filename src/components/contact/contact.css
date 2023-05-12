@@ -1,6 +1,6 @@
 .c {
     display: flex;
-    height: 100vh;
+    min-height: 100vh;
     position: relative;
 }
 
@@ -17,7 +17,7 @@
     position: absolute; /* c-wrapper fill all space */
     top: 0; right: 0; bottom: 0; left: 0; /* c-wrapper fill all space */
     gap: 10px; /* space between child divs */
-    justify-content: flex-start;
+    justify-content: center;
 }
 
 .c-left {
@@ -76,13 +76,13 @@ input {
     border-bottom: 1px solid black;
     margin: 10px 0px;
     font-size: 14px;
-    padding-left: 10px; /* for placeholder */
+    padding-left: 8px; /* for placeholder */
 }
 
 textarea {
     width: 100%;
     margin: 10px 0px;
-    padding-left: 10px;
+    padding-left: 8px;
     padding-top: 5px;
     font-size: 14px;
     resize: none; /* disable resize */
@@ -95,6 +95,7 @@ button {
     color: white;
     font-weight: 500;
     cursor: pointer;
+    margin-top: 10px;
 }
 
 /* Responsive design */
@@ -129,10 +130,6 @@ button {
         height: 40px;
         margin: 10px;
         margin-left: 0px;
-    }
-
-    textarea {
-        padding-top: 0px;
     }
 
     button {

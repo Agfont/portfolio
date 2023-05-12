@@ -1,3 +1,4 @@
+import tfg from "./img/tfg_font_gouveia_arthur.png";
 export const products = [
     {
       id: 1,
@@ -11,7 +12,7 @@ export const products = [
     },
     {
       id: 3,
-      img: "https://github.com/Agfont.png",
-      link: "",
+      img: tfg,
+      link: "https://diposit.ub.edu/dspace/handle/2445/196961",
     },
   ];
