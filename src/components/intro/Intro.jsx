@@ -32,19 +32,16 @@ const Intro = () => {
     <div className='i'>
         <div className="i-left">
             <div className="i-left-wrapper">
-                <h2 className="i-intro">Hello, my name is</h2>
+                <h2 className="i-intro">Hello, I'm</h2>
                 <h1 className="i-name">{text}</h1>
                 <div className="i-title">
                     <div className="i-title-wrapper">
                         <div className="i-title-item">Software Engineer</div>
                         <div className="i-title-item">Full Stack Developer</div>
-                        <div className="i-title-item">Cloud Engineer</div>
                         <div className="i-title-item">Data Scientist</div>
                     </div>
                 </div>
-                <p className="i-desc">I design and develop modern websites for every kind of customers, 
-                especially landing pages and online stores.
-                </p>
+                <p className="i-desc">I develop modern software for every business.</p>
             </div>
         </div>
         <div className="i-right">

@@ -28,7 +28,7 @@ function Contact() {
       <div className="c-bg"></div>
       <div className="c-wrapper">
         <div className="c-left">
-          <h1 className="c-title">Tell me about your project...</h1>
+          <h1 className="c-title">Let's do business together...</h1>
           <div className="c-info">
             <div className="c-info-item">
               <img 
@@ -49,8 +49,7 @@ function Contact() {
         </div>
         <div className="c-right">
           <p className="c-desc">
-            <b>What's your story?</b> Get in touch. Always available for
-            freelancing.
+            <b>What's your story?</b> Get in touch.
           </p>
           <form ref={form} onSubmit={handleSubmit}>
             <input style={darkMode ? {backgroundColor: "#333", color: "white"} : {}} type="text" placeholder="Name" name="user_name" />

@@ -5,7 +5,7 @@
 }
 
 .c-bg {
-    width: 20px;
+    width: 18px;
     height: 100%;
     background-color: #59b256;
     position: absolute; /* don't distract other divs*/
@@ -16,26 +16,27 @@
     padding: 50px;
     position: absolute; /* c-wrapper fill all space */
     top: 0; right: 0; bottom: 0; left: 0; /* c-wrapper fill all space */
-    gap: 10px; /* space between child divs */
-    justify-content: center;
+    gap: 20px 20px; /* space between child divs */
 }
 
 .c-left {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 50%;
 }
 
 .c-right {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    min-width: 150px;
+    flex-grow: 1;
 }
 
 .c-title {
-    font-size: 48px;
+    font-size: 42px;
     margin-bottom: 30px;
+    line-height: 1.2;
     width: 90%;
 }
 
@@ -70,7 +71,7 @@ form {
 }
 
 input {
-    width: 60%;
+    width: 70%;
     height: 50px;
     border: none;
     border-bottom: 1px solid black;
@@ -104,6 +105,10 @@ button {
     .c-wrapper {
         flex-direction: column;
         padding: 0px 30px;
+    }
+
+    .c-left {
+        width: 100%;
     }
 
     .c-title {
