@@ -35,9 +35,10 @@
 /* Responsive design */
 @media screen and (max-width: 480px) {
     .pl { 
-        padding: 20px 0px;
-        padding-top: 0px;
-        height: auto;
+        padding: 0px;
+        padding-bottom: 30px;
+        min-height: auto;
+        gap: 20px;
     }
 
     .pl-title {
