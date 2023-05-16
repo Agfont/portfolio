@@ -48,7 +48,7 @@ function Contact() {
             </div>
             <div className="c-info-item">
               <img className="c-icon" src={Address} alt="" />
-              02341-002, Tucuruvi - São Paulo, Brasil
+                São Paulo, Brasil
             </div>
           </div>
         </div>
