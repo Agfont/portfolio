@@ -10,12 +10,7 @@ function Contact() {
   const form = useRef();
   const theme = useContext(ThemeContext);
   const darkMode = theme.state.darkMode;
-  const [done, setDone] = useState(false);
   const [buttonText, setButtonText] = useState('Submit');
-
-  function handleClick() {
-    setButtonText('Sent!');
-  }
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -23,7 +18,7 @@ function Contact() {
     emailjs.sendForm('portfolio', 'template', form.current, 'eRNUslGAo4HXHq4jH')
       .then((result) => {
           console.log(result.text);
-          setDone(true);
+          setButtonText('Sent!');
       }, (error) => {
           console.log(error.text);
       });
