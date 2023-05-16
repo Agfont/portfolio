@@ -56,8 +56,7 @@ function Contact() {
             <input style={darkMode ? {backgroundColor: "#333", color: "white"} : {}} type="text" placeholder="Subject" name="user_subject" />
             <input style={darkMode ? {backgroundColor: "#333", color: "white"} : {}} type="text" placeholder="Email" name="user_email" />
             <textarea style={darkMode ? {backgroundColor: "#333", color: "white", border: "none" } : {}} rows="5" placeholder="Message" name="message" />
-            <button>Submit</button>
-            {done && "Sent!"}
+            <button>{done ? "Submit" : "Sent!"}</button>
           </form>
         </div>
       </div>
