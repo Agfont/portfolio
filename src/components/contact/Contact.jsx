@@ -11,6 +11,11 @@ function Contact() {
   const theme = useContext(ThemeContext);
   const darkMode = theme.state.darkMode;
   const [done, setDone] = useState(false);
+  const [buttonText, setButtonText] = useState('Submit');
+
+  function handleClick() {
+    setButtonText('Sent!');
+  }
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -56,7 +61,7 @@ function Contact() {
             <input style={darkMode ? {backgroundColor: "#333", color: "white"} : {}} type="text" placeholder="Subject" name="user_subject" />
             <input style={darkMode ? {backgroundColor: "#333", color: "white"} : {}} type="text" placeholder="Email" name="user_email" />
             <textarea style={darkMode ? {backgroundColor: "#333", color: "white", border: "none" } : {}} rows="5" placeholder="Message" name="message" />
-            <button>{done ? "Submit" : "Sent!"}</button>
+            <button>{buttonText}</button>
           </form>
         </div>
       </div>
