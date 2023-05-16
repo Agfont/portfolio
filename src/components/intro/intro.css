@@ -1,6 +1,7 @@
 .i {
     display: flex;
     min-height: 100vh;
+    min-height: '-webkit-fill-available';
 }
 
 .i-left {
@@ -12,6 +13,7 @@
 
 .i-right {
     flex: 1;
+    min-height: 50vh;
     position: relative;
 }
 
@@ -55,18 +57,15 @@
 
 .i-title-wrapper {
     height: 100%;
-    animation: move 6s ease-in-out infinite alternate;
+    animation: move 3s ease-in-out infinite alternate;
 }
 
 @keyframes move {
-    33%{
+    50%{
         transform: translateY(-50px);
     }
-    66%{
-        transform: translateY(-100px);
-    }
     100%{
-        transform: translateY(-150px);
+        transform: translateY(-100px);
     }
 }
 
@@ -104,8 +103,10 @@
 @media screen and (max-width: 480px) {
     .i {
         flex-direction: column;
-        inset: 0px;
-        position: absolute;
+    }
+
+    .i-title {
+        margin-top: 15px;
     }
 
     .i-left-wrapper {
