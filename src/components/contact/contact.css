@@ -101,7 +101,7 @@ button {
 
 /* Responsive design */
 @media screen and (max-width: 480px) {
-    .c-bg {width: 15px;}
+    .c-bg {width: 12px;}
     .c-wrapper {
         flex-direction: column;
         padding: 0px 30px;

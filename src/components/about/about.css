@@ -62,6 +62,11 @@
         flex-direction: column;
         text-align: center;
     }
+
+    .a-title {
+        font-size: 26px;
+    }
+
     .a-left {
         width: 100%;
         padding-top: 20px;
