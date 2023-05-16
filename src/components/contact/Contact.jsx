@@ -40,11 +40,17 @@ function Contact() {
                 src={Phone}
                 alt="" className="c-icon"
               />
-              +55 11 99379-4570
+              <a style={{color: darkMode ? "white" : "black"}}
+                href="tel:+55 11 99379-4570" >
+                  +55 11 99379-4570
+              </a>
             </div>
             <div className="c-info-item">
               <img className="c-icon" src={Email} alt="" />
-              arthurfont2000@gmail.com
+              <a style={{color: darkMode ? "white" : "black"}}
+                href="mailto:arthurfont2000@gmail.com" >
+                  arthurfont2000@gmail.com
+              </a>
             </div>
             <div className="c-info-item">
               <img className="c-icon" src={Address} alt="" />
