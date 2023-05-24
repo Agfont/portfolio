@@ -54,9 +54,14 @@
 }
 
 .c-icon {
+    flex-shrink: 0;
     width: 30px;
     height: 30px;
     margin-right: 20px;
+}
+
+.c-icon-text {
+    word-break: break-word;
 }
 
 .c-desc {

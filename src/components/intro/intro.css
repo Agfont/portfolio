@@ -31,6 +31,7 @@
 
 .i-name {
     font-size: 60px;
+    line-height: 1.1;
 }
 
 .i-name::after {
@@ -52,6 +53,7 @@
 .i-title {
     height: 50px;
     overflow: hidden;
+    white-space: nowrap;
 }
 
 .i-title-wrapper {
@@ -99,6 +101,13 @@
 }
 
 /* Responsive design */
+@media screen and (max-width: 640px) {
+    .i-title-item {
+        height: 50px;
+        font-size: 26px;
+    }
+}
+
 @media screen and (max-width: 480px) {
     .i {
         flex-direction: column;

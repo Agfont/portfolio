@@ -1,10 +1,8 @@
 import "./contact.css"
-import Phone from "../../img/phone.png"
-import Address from "../../img/address.png"
-import Email from "../../img/email.png"
 import { useContext, useRef, useState } from "react"
 import { ThemeContext } from "../../context/DarkMode"
 import emailjs from '@emailjs/browser'
+import { DevicePhoneMobileIcon, EnvelopeIcon, GlobeAmericasIcon} from "@heroicons/react/24/outline"
 
 function Contact() {
   const form = useRef();
@@ -31,25 +29,23 @@ function Contact() {
           <h1 className="c-title">Let's do business together...</h1>
           <div className="c-info">
             <div className="c-info-item">
-              <img 
-                src={Phone}
-                alt="" className="c-icon"
-              />
+              <DevicePhoneMobileIcon className="c-icon"/>
               <a style={{color: darkMode ? "white" : "black"}}
                 href="tel:+55 11 99379-4570" >
                   +55 11 99379-4570
               </a>
             </div>
             <div className="c-info-item">
-              <img className="c-icon" src={Email} alt="" />
+              <EnvelopeIcon className="c-icon"/>
               <a style={{color: darkMode ? "white" : "black"}}
+                className="c-icon-text"
                 href="mailto:arthurfont2000@gmail.com" >
                   arthurfont2000@gmail.com
               </a>
             </div>
             <div className="c-info-item">
-              <img className="c-icon" src={Address} alt="" />
-                São Paulo, Brasil
+              <GlobeAmericasIcon className="c-icon"/>
+              São Paulo, Brasil 
             </div>
           </div>
         </div>
