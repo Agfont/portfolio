@@ -3,6 +3,6 @@ export const products = [
     {
       id: 1,
       img: tfg,
-      link: "https://diposit.ub.edu/dspace/handle/2445/196961",
+      link: "https://diposit.ub.edu/dspace/handle/2445/196961?locale=en",
     },
   ];

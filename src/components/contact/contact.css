@@ -7,7 +7,7 @@
 .c-bg {
     width: 18px;
     height: 100%;
-    background-color: #59b256;
+    background-color: peru;
     position: absolute; /* don't distract other divs*/
 }
 
@@ -97,7 +97,7 @@ textarea {
 button {
     border: none;
     padding: 15px;
-    background-color: #59b256;
+    background-color: peru;
     color: white;
     font-weight: 500;
     cursor: pointer;

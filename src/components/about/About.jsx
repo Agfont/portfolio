@@ -1,5 +1,5 @@
 import "./about.css"
-import Surf from "../../img/surf.jpg"
+import Me from "../../img/me.jpeg"
 
 const About = () => {
   return (
@@ -8,14 +8,14 @@ const About = () => {
         <div className="a-card bg"></div>
         <div className="a-card">
           <img 
-            src={Surf}
+            src={Me}
             alt="" className="a-img" />
         </div>
       </div>
       <div className="a-right">
         <h1 className="a-title">About Me</h1>
         <p className="a-sub">
-          Software engineer passionate about soccer, tech and surf.
+          Software engineer passionate about soccer and tech.
         </p>
         <p className="a-desc">
           - Bachelor of Computer Engineering at Universitat de Barcelona. <br></br>

@@ -1,5 +1,4 @@
 import "./intro.css"
-import Me from "../../img/me.jpeg";
 import { useState } from "react";
 import { useEffect } from "react";
 
@@ -46,7 +45,6 @@ const Intro = () => {
         </div>
         <div className="i-right">
             <div className="i-bg"></div>
-            <img src={Me} alt="" className="i-img" />
         </div>
     </div>
   )
